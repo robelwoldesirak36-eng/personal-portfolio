@@ -1,205 +1,70 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The personal portfolio of Robel Woldesirak, an Information Systems student at Wollo University.">
-  <meta name="theme-color" content="#073f36">
-  <title>Robel Woldesirak | Personal Portfolio</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-
-  <!-- Bootstrap 5: responsive grid and ready-made UI utilities/components. -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-        crossorigin="anonymous">
-
-  <!-- Tailwind CSS v4 browser build. See README for the production build option. -->
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
-  <!-- Your custom theme is loaded last so it can control the portfolio design. -->
-  <link rel="stylesheet" href="css/style.css">
-
-  <script>
-    (() => {
-      try {
-        const saved = localStorage.getItem("robel-theme");
-        const preferred = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-        document.documentElement.dataset.theme = saved || preferred;
-      } catch {
-        document.documentElement.dataset.theme = "light";
-      }
-    })();
-  </script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Robel Woldesirak, Information Systems student at Wollo University.">
+<meta name="theme-color" content="#f2f0e9"><title>Robel Woldesirak — Information Systems</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="css/style.css">
+<script>(()=>{try{document.documentElement.dataset.theme=localStorage.getItem("robel-theme")||"light"}catch{document.documentElement.dataset.theme="light"}})();</script>
 </head>
 <body>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="site-header"><nav class="site-nav container-fluid" aria-label="Main navigation">
+<a class="wordmark" href="#home"><span class="wordmark-symbol">R.</span><span>ROBEL WOLDESIRAK</span></a>
+<button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+<div class="nav-links" id="nav-links">
+<a class="nav-link active" href="#home">Overview</a><a class="nav-link" href="#work">Work</a><a class="nav-link" href="#about">Profile</a><a class="nav-link" href="#skills">Toolkit</a><a class="nav-link" href="#education">Education</a><a class="nav-link nav-contact" href="#contact">Contact ↗</a>
+<button class="theme-toggle" id="theme-toggle" aria-label="Switch color theme"><span class="theme-icon">◐</span></button></div></nav></header>
+<main>
+<section class="hero section-shell character-section" id="home">
+<div class="hero-index mono"><span>PORTFOLIO / 2026</span><span>ETHIOPIA · EAT</span></div>
+<div class="hero-layout container-fluid"><div class="hero-copy">
+<p class="overline"><span class="overline-mark"></span> INFORMATION SYSTEMS STUDENT</p>
+<h1>Robel<br><span class="name-outline">Woldesirak</span><span class="period">.</span></h1>
+<div class="hero-bottom"><p class="hero-summary">I study information systems at Wollo University. My current work is focused on web development, databases and programming fundamentals.</p>
+<div class="hero-links"><a class="link-underline" href="#work">View selected work <span>↘</span></a><a class="link-quiet" href="mailto:robelwoldesirak@gmail.com">Email me ↗</a></div></div></div>
+<aside class="hero-aside"><div class="index-art"><div class="art-top mono"><span>RW / 01</span><span>PERSONAL INDEX</span></div><div class="art-grid"></div><div class="art-monogram">R<span>W</span></div><div class="art-coordinate mono">11° N<br>39° E</div><div class="art-bottom"><span>STUDENT<br>DEVELOPER</span><span class="art-arrow">↗</span></div></div><div class="aside-caption mono"><span>BASED IN ETHIOPIA</span><span>WOLLO UNIVERSITY</span></div></aside></div>
+<div class="hero-rule mono"><span>SCROLL TO EXPLORE</span><span class="rule-line"></span><span>01 — 05</span></div></section>
 
-  <header class="site-header">
-    <nav class="site-navbar site-container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Robel Woldesirak home">
-        <span class="brand-mark">R</span><span>Robel<span class="brand-dot">.</span></span>
-      </a>
+<section class="work-section section-shell character-section" id="work"><div class="section-top container-fluid"><p class="section-label mono">01 / SELECTED WORK</p><p class="section-note">Coursework and personal practice. No client work is claimed.</p></div>
+<div class="work-heading container-fluid"><h2>Things I've<br><em>worked on.</em></h2><p>Some projects are still in progress. Each entry describes the work as it is, not as a finished product.</p></div>
+<div class="project-toolbar container-fluid"><span class="mono">INDEX / 03 ITEMS</span><div class="project-filters" role="group" aria-label="Filter projects">
+<button class="filter-button active" data-filter="all" aria-pressed="true">All</button><button class="filter-button" data-filter="web" aria-pressed="false">Web</button><button class="filter-button" data-filter="database" aria-pressed="false">Database</button><button class="filter-button" data-filter="programming" aria-pressed="false">Programming</button></div></div>
+<div class="projects-list container-fluid" id="projects-grid">
+<article class="project-card reveal" data-category="web"><div class="project-visual visual-portfolio"><span class="visual-label mono">WEB / 001</span><div class="mock-browser"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-page"><b>RW.</b><span></span><span></span><strong>PORTFOLIO<br>WEBSITE</strong><small>HTML · CSS · JS</small></div></div><span class="visual-stamp">PERSONAL<br>WEBSITE</span></div><div class="project-detail"><div class="project-meta mono"><span>01 — WEB DEVELOPMENT</span><span>IN PROGRESS</span></div><h3>Personal portfolio</h3><p>A responsive website presenting my education, technical skills and practice work. Includes a theme switch, mobile navigation and project filtering.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>Tailwind CSS</span></div><a class="project-link" href="https://github.com/robelwoldesirak36-eng/personal-portfolio" target="_blank" rel="noopener">Repository <span>↗</span></a></div></article>
+<article class="project-card reveal" data-category="database"><div class="project-visual visual-database"><span class="visual-label mono">DATA / 002</span><div class="database-graphic"><div class="db-cylinder"><span>TABLE</span><b>SQL</b><span>QUERY</span></div><div class="db-lines"><i></i><i></i><i></i><i></i></div></div><span class="visual-stamp">DATABASE<br>LABS</span></div><div class="project-detail"><div class="project-meta mono"><span>02 — DATABASE SYSTEMS</span><span>COURSEWORK</span></div><h3>Database lab exercises</h3><p>University practice covering relational data, SQL queries, joins, subqueries and views.</p><div class="tag-row"><span>SQL</span><span>DBMS</span><span>Relational data</span></div><span class="project-link project-static">Course practice <span>↗</span></span></div></article>
+<article class="project-card reveal" data-category="programming"><div class="project-visual visual-code"><span class="visual-label mono">CODE / 003</span><div class="code-sheet"><span>01&nbsp; public class</span><b>02&nbsp; &nbsp; Main {</b><span>03&nbsp; &nbsp; &nbsp; // practice</span><b>04&nbsp; &nbsp; &nbsp; System.out</b><span>05&nbsp; &nbsp; }</span></div><span class="visual-stamp">JAVA<br>PRACTICE</span></div><div class="project-detail"><div class="project-meta mono"><span>03 — PROGRAMMING</span><span>COURSEWORK</span></div><h3>Programming exercises</h3><p>Small exercises from programming coursework, covering Java syntax, control flow and problem-solving basics.</p><div class="tag-row"><span>Java</span><span>Logic</span><span>Fundamentals</span></div><span class="project-link project-static">Study exercises <span>↗</span></span></div></article>
+</div></section>
 
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation"
-              aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
+<section class="profile-section section-shell character-section" id="about"><div class="section-top container-fluid"><p class="section-label mono">02 / PROFILE</p><p class="section-note">A short introduction, without the sales pitch.</p></div>
+<div class="profile-layout container-fluid"><h2>Currently<br>studying <em>systems.</em></h2><div class="profile-copy"><p class="profile-lead">I'm an undergraduate Information Systems student at Wollo University, Kombolcha Institute of Technology.</p><p>My coursework and independent practice have introduced me to web technologies, Java programming, database systems and networking. I'm continuing to build practical skills alongside my degree.</p><div class="profile-facts"><div><span class="mono">01 / LOCATION</span><b>Ethiopia</b></div><div><span class="mono">02 / FIELD</span><b>Information Systems</b></div><div><span class="mono">03 / CURRENT FOCUS</span><b>Web · SQL · Programming</b></div></div></div></div></section>
 
-      <div class="nav-links" id="nav-links">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#contact" class="nav-link nav-contact">Contact <span aria-hidden="true">↗</span></a>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
-          <span class="theme-icon" aria-hidden="true">☾</span>
-        </button>
-      </div>
-    </nav>
-  </header>
+<section class="skills-section section-shell" id="skills"><div class="section-top container-fluid"><p class="section-label mono">03 / TOOLKIT</p><p class="section-note">Current learning areas and tools.</p></div>
+<div class="skills-layout container-fluid"><h2>Tools &<br><em>technology.</em></h2><div class="skills-content">
+<div class="skill-row reveal"><div><b>HTML & CSS</b><span class="mono">WEB FOUNDATIONS</span></div><span class="skill-status">Learning</span><div class="skill-line"><i class="skill-fill" data-level="35"></i></div></div>
+<div class="skill-row reveal"><div><b>JavaScript</b><span class="mono">WEB INTERACTION</span></div><span class="skill-status">Learning</span><div class="skill-line"><i class="skill-fill" data-level="20"></i></div></div>
+<div class="skill-row reveal"><div><b>Java</b><span class="mono">PROGRAMMING</span></div><span class="skill-status">Learning</span><div class="skill-line"><i class="skill-fill" data-level="25"></i></div></div>
+<div class="skill-row reveal"><div><b>SQL & Databases</b><span class="mono">DATA</span></div><span class="skill-status">Developing</span><div class="skill-line"><i class="skill-fill" data-level="35"></i></div></div>
+<div class="skill-row reveal"><div><b>Git & GitHub</b><span class="mono">VERSION CONTROL</span></div><span class="skill-status">Learning</span><div class="skill-line"><i class="skill-fill" data-level="20"></i></div></div>
+<div class="other-tools"><span class="mono">ALSO FAMILIAR WITH</span><div class="tag-row"><span>Microsoft Word</span><span>Excel</span><span>PowerPoint</span><span>Packet Tracer</span></div></div>
+</div></div></section>
 
-  <main>
-    <section class="hero section site-container" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow reveal"><span class="status-dot"></span> INFORMATION SYSTEMS STUDENT</div>
-        <p class="hero-greeting reveal">Hello, I'm</p>
-        <h1 class="reveal">Robel <span>Woldesirak.</span></h1>
-        <h2 class="hero-role reveal">Learning today. <span>Building for tomorrow.</span></h2>
-        <p class="hero-description reveal">I’m an Information Systems student interested in creating useful digital experiences, understanding data, and exploring how technology can solve real-world problems.</p>
-        <div class="hero-actions reveal">
-          <a class="button button-primary btn rounded-pill px-4" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-          <a class="button button-quiet btn rounded-pill px-4" href="#contact">Get in touch</a>
-        </div>
-        <div class="hero-meta reveal"><span>Based in Ethiopia</span><i></i><span>Wollo University</span></div>
-      </div>
+<section class="education-section section-shell" id="education"><div class="section-top container-fluid"><p class="section-label mono">04 / EDUCATION</p><p class="section-note">Formal study and completed certificates.</p></div>
+<div class="education-layout container-fluid"><h2>Education<br><em>& credentials.</em></h2><div class="education-list">
+<article class="education-item reveal"><span class="mono">UNDERGRADUATE / CURRENT</span><div><h3>BSc, Information Systems</h3><p>Wollo University · Kombolcha Institute of Technology</p></div><span class="education-date">Expected 2028</span></article>
+<article class="education-item reveal"><span class="mono">CERTIFICATE / COMPLETED</span><div><h3>Data Literacy</h3><p>ALX</p></div><span class="education-date">Completed</span></article>
+<article class="education-item reveal"><span class="mono">CERTIFICATE / COMPLETED</span><div><h3>AI Literacy</h3><p>ALX</p></div><span class="education-date">Completed</span></article>
+</div></div></section>
 
-      <div class="hero-visual reveal">
-        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="profile-card">
-          <div class="profile-top"><span class="mini-label">MY DIGITAL SPACE</span><span class="live-dot"></span></div>
-          <div class="profile-avatar" aria-label="Decorative profile initials">RW</div>
-          <p class="profile-name">Robel Woldesirak</p>
-          <p class="profile-caption">Information Systems</p>
-          <div class="profile-divider"></div>
-          <div class="profile-facts"><span>Curiosity</span><strong>Always on</strong></div>
-          <div class="profile-facts"><span>Current focus</span><strong>Web &amp; Data</strong></div>
-          <div class="profile-chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-        </div>
-        <div class="floating-note note-top"><span class="note-symbol">✦</span><span>Stay curious</span></div>
-        <div class="floating-note note-bottom"><span class="note-symbol">⌘</span><span>Keep creating</span></div>
-      </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
-    </section>
-
-    <section class="section about-section" id="about">
-      <div class="site-container">
-        <div class="section-heading reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Technology meets <span>curiosity.</span></h2></div>
-        <div class="about-grid">
-          <div class="about-copy reveal">
-            <p class="lead">I’m building my path in technology one skill, one experiment, and one project at a time.</p>
-            <p>I study Information Systems at Wollo University, Kombolcha Institute of Technology. I enjoy learning how software, data, and people connect, and I’m working toward turning what I learn in class into practical solutions.</p>
-            <p>At this stage, I’m focused on strengthening my foundations, practicing consistently, and developing projects that show my progress.</p>
-          </div>
-          <div class="about-highlight reveal"><span class="highlight-icon">✧</span><p>My approach</p><h3>Learn with purpose.<br>Build with patience.</h3><span class="highlight-line"></span><small>Curiosity is where good work begins.</small></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section site-container" id="skills">
-      <div class="section-heading reveal"><p class="eyebrow">WHAT I'M LEARNING</p><h2>Skills in <span>progress.</span></h2><p class="section-intro">A realistic snapshot of my current abilities. These levels describe my learning stage, not formal certifications.</p></div>
-      <div class="skills-layout">
-        <div class="skills-panel reveal">
-          <div class="panel-heading"><h3>Technical skills</h3><span class="panel-tag">DEVELOPING</span></div>
-          <div class="skill-list">
-            <div class="skill-item"><div class="skill-label"><span>HTML</span><span class="skill-level">Foundational</span></div><div class="skill-track"><span class="skill-fill" data-level="35"></span></div></div>
-            <div class="skill-item"><div class="skill-label"><span>CSS</span><span class="skill-level">Foundational</span></div><div class="skill-track"><span class="skill-fill" data-level="30"></span></div></div>
-            <div class="skill-item"><div class="skill-label"><span>JavaScript</span><span class="skill-level">Learning</span></div><div class="skill-track"><span class="skill-fill" data-level="20"></span></div></div>
-            <div class="skill-item"><div class="skill-label"><span>Java</span><span class="skill-level">Learning</span></div><div class="skill-track"><span class="skill-fill" data-level="25"></span></div></div>
-            <div class="skill-item"><div class="skill-label"><span>SQL &amp; Databases</span><span class="skill-level">Developing</span></div><div class="skill-track"><span class="skill-fill" data-level="35"></span></div></div>
-            <div class="skill-item"><div class="skill-label"><span>Git &amp; GitHub</span><span class="skill-level">Learning</span></div><div class="skill-track"><span class="skill-fill" data-level="20"></span></div></div>
-          </div>
-        </div>
-        <div class="skills-side">
-          <div class="office-card reveal"><span class="side-icon">▦</span><div><h3>Microsoft Office</h3><p>Intermediate</p><div class="mini-track"><span style="width:65%"></span></div></div></div>
-          <div class="focus-card reveal"><p class="eyebrow">AREAS OF INTEREST</p><div class="interest-tags"><span>Web Development</span><span>Data Analytics</span><span>Artificial Intelligence</span><span>Cloud Computing</span><span>Cybersecurity</span><span>Software Engineering</span></div></div>
-          <p class="skill-note reveal">Skill bars are approximate self-assessments and will change as I gain more hands-on experience.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects">
-      <div class="site-container">
-        <div class="section-heading reveal"><p class="eyebrow">SELECTED PRACTICE</p><h2>Learning through <span>projects.</span></h2><p class="section-intro">These are learning activities and portfolio work, not commercial client projects.</p></div>
-        <div class="project-filters reveal" role="group" aria-label="Filter projects">
-          <button class="filter-button active" type="button" data-filter="all">All</button>
-          <button class="filter-button" type="button" data-filter="web">Web</button>
-          <button class="filter-button" type="button" data-filter="database">Database</button>
-          <button class="filter-button" type="button" data-filter="programming">Programming</button>
-        </div>
-        <div class="projects-grid" id="projects-grid">
-          <article class="project-card reveal" data-category="web"><div class="project-visual visual-web"><span class="project-number">01</span><span class="visual-code">&lt;/&gt;</span><span class="visual-caption">WEB DESIGN</span></div><div class="project-content"><div class="project-type">PERSONAL PROJECT</div><h3>Personal Portfolio Website</h3><p>A responsive website presenting my background, skills, learning journey, and contact information.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-status">In progress</span></div></article>
-          <article class="project-card reveal" data-category="database"><div class="project-visual visual-data"><span class="project-number">02</span><span class="visual-code">▤</span><span class="visual-caption">DATABASE PRACTICE</span></div><div class="project-content"><div class="project-type">UNIVERSITY PRACTICE</div><h3>Database Lab Exercises</h3><p>Practice with SQL queries, joins, subqueries, views, and relational database concepts through coursework.</p><div class="project-tags"><span>SQL</span><span>DBMS</span><span>Queries</span></div><span class="project-status">Learning activity</span></div></article>
-          <article class="project-card reveal" data-category="programming"><div class="project-visual visual-code"><span class="project-number">03</span><span class="visual-code">{ }</span><span class="visual-caption">PROGRAMMING</span></div><div class="project-content"><div class="project-type">UNIVERSITY PRACTICE</div><h3>Programming Exercises</h3><p>Small exercises that help me practice programming logic, problem-solving, and core Java concepts.</p><div class="project-tags"><span>Java</span><span>Logic</span><span>Practice</span></div><span class="project-status">Learning activity</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section site-container" id="education">
-      <div class="section-heading reveal"><p class="eyebrow">MY ACADEMIC PATH</p><h2>Education &amp; <span>learning.</span></h2></div>
-      <div class="timeline">
-        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">EXPECTED GRADUATION · 2028</div><h3>BSc in Information Systems</h3><p class="timeline-place">Wollo University · Kombolcha Institute of Technology</p><p>Studying information systems, databases, programming, and the role of technology in organizations.</p><span class="timeline-status">Currently studying</span></article>
-        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">CERTIFICATE</div><h3>Data Literacy and AI Literacy</h3><p class="timeline-place">ALX</p><p>Coursework focused on understanding data and developing foundational AI literacy.</p><span class="timeline-status">Completed</span></article>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="site-container contact-container">
-        <div class="section-heading reveal"><p class="eyebrow">LET'S CONNECT</p><h2>Have an idea? <span>Let's talk.</span></h2><p class="section-intro">I’m open to learning opportunities, collaboration, and connecting with people in technology.</p></div>
-        <div class="contact-grid">
-          <div class="contact-info reveal">
-            <a class="contact-link" href="mailto:robelwoldesirak@gmail.com">
-              <span class="contact-icon">✉</span><span><small>EMAIL ME</small><strong>robelwoldesirak@gmail.com</strong></span><b>↗</b>
-            </a>
-            <a class="contact-link" href="https://github.com/robelwoldesirak36-eng" target="_blank" rel="noopener noreferrer">
-              <span class="contact-icon">⌘</span><span><small>GITHUB</small><strong>github.com/robelwoldesirak36-eng</strong></span><b>↗</b>
-            </a>
-            <a class="contact-link" href="https://www.linkedin.com/in/robel-woldesirak-86602b356/" target="_blank" rel="noopener noreferrer">
-              <span class="contact-icon">in</span><span><small>LINKEDIN</small><strong>Robel Woldesirak</strong></span><b>↗</b>
-            </a>
-          </div>
-
-          <form class="contact-form reveal" id="contact-form">
-            <div class="form-heading"><h3>Send a message</h3><span>I'll be glad to hear from you.</span></div>
-            <label for="name">Your name</label>
-            <input class="form-control" id="name" name="name" type="text" placeholder="Enter your name" required minlength="2">
-            <label for="email">Email address</label>
-            <input class="form-control" id="email" name="email" type="email" placeholder="you@example.com" required>
-            <label for="message">Message</label>
-            <textarea class="form-control" id="message" name="message" rows="4" placeholder="Write your message..." required minlength="10"></textarea>
-            <button class="button button-primary btn rounded-pill px-4 form-submit" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite">This form opens your email app. It does not send messages to a website server.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="site-container footer-inner">
-      <a class="brand" href="#home"><span class="brand-mark">R</span><span>Robel<span class="brand-dot">.</span></span></a>
-      <p>Designed and built with curiosity.</p>
-      <span>© <span id="year"></span> Robel Woldesirak</span>
-    </div>
-  </footer>
-
-  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-          crossorigin="anonymous"></script>
-  <script src="js/script.js"></script>
-</body>
-</html>
+<section class="contact-section section-shell character-section" id="contact"><div class="section-top container-fluid"><p class="section-label mono">05 / CONTACT</p><p class="section-note">Direct contact details.</p></div>
+<div class="contact-layout container-fluid"><div><h2>Get in<br><em>touch.</em></h2><p class="contact-intro">For a question or a relevant opportunity, email is the best way to reach me.</p><a class="email-address" href="mailto:robelwoldesirak@gmail.com">robelwoldesirak@gmail.com ↗</a></div>
+<div class="contact-details"><a href="https://github.com/robelwoldesirak36-eng" target="_blank" rel="noopener"><span class="mono">GITHUB</span><b>robelwoldesirak36-eng</b><span>↗</span></a><a href="https://www.linkedin.com/in/robel-woldesirak-86602b356/" target="_blank" rel="noopener"><span class="mono">LINKEDIN</span><b>Robel Woldesirak</b><span>↗</span></a><a href="mailto:robelwoldesirak@gmail.com"><span class="mono">EMAIL</span><b>robelwoldesirak@gmail.com</b><span>↗</span></a></div></div></section>
+</main>
+<footer class="site-footer"><div class="container-fluid footer-inner"><a class="wordmark" href="#home"><span class="wordmark-symbol">R.</span><span>ROBEL WOLDESIRAK</span></a><span class="footer-copy mono">© <span id="year"></span> · PERSONAL WEBSITE</span><a class="back-to-top" href="#home" aria-label="Back to top">↑</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script><script src="js/script.js"></script>
+</body></html>
