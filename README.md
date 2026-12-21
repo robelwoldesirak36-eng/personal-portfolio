@@ -98,4 +98,4 @@ git push origin main
 
 The form validates the visitor's entries and opens their email application with a prepared message. It does not send messages to a server. The destination email is set to `robelwoldesirak@gmail.com` to match the email shown in the contact section.
 
-To visit my personal website click https://robelwoldesirak36-eng.github.io/personal-portfolio/
+To visit my personal website click: https://robelwoldesirak36-eng.github.io/personal-portfolio/
